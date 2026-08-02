@@ -1,7 +1,5 @@
 # About Me:
-🧑‍💻 Check out my portfolio in [Portfolio](https://savory-nation-040.notion.site/Wan-Muhammad-Aqil-Portfolio-199e680a6bfc8004b353c9973afd667b) , [Dorahack](https://dorahacks.io/hacker/wanaqil) ,
-[Devpost](https://devpost.com/wanaqilre?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav) and 
-[Devfolio](https://devfolio.co/@wanaqil)
+🧑‍💻 Check out my portfolio in [Portfolio](https://savory-nation-040.notion.site/Wan-Muhammad-Aqil-Portfolio-199e680a6bfc8004b353c9973afd667b)
 
 ## 🌐 Check out my social:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/wan-aqil/) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/https://twitter.com/wanaokii) 
